@@ -1,0 +1,51 @@
+@charset "UTF-8";
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-attachment: fixed;
+}
+
+a {
+    color: rgb(13, 3, 3);
+    text-decoration: none;
+    
+}
+h2 { 
+    text-align: center;
+    color: #024059;
+    
+}
+
+p { 
+    text-decoration: justify;
+    color: #03A64A;
+}
+
+body {
+    background-image: linear-gradient(to right, #04BF8A,#025940 );
+
+}
+
+main {
+    background-color: rgb(208, 240, 24);
+    width: 600px;
+    padding: 10px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 5px 5px 17px rgb(183, 241, 182);
+    flex: 1;
+    
+    
+}
+
+h1{
+    color: #026873;
+    text-shadow: #35c4d3;
+}
+
+.rodape {
+background-color: #eeecec;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
